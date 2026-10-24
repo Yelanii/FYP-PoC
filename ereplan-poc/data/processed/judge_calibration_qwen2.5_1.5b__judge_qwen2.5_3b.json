@@ -1,0 +1,28 @@
+{
+ "model": "qwen2.5:1.5b",
+ "n_expressions": 161,
+ "judges": {
+  "yesno": {
+   "catch_rate_obvious": 0.979296066252588,
+   "catch_rate_subtle": 0.9347826086956522,
+   "false_alarm_rate": 0.5217391304347826,
+   "valid": false
+  },
+  "recompute": {
+   "catch_rate_obvious": 1.0,
+   "catch_rate_subtle": 1.0,
+   "false_alarm_rate": 0.049689440993788817,
+   "valid": true
+  }
+ },
+ "gate": {
+  "max_false_alarm": 0.3,
+  "min_catch_obvious": 0.5
+ },
+ "judge": "recompute",
+ "note": "real LLM judge",
+ "catch_rate_obvious": 1.0,
+ "catch_rate_subtle": 1.0,
+ "false_alarm_rate": 0.049689440993788817,
+ "judge_model": "qwen2.5:3b"
+}

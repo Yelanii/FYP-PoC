@@ -1,0 +1,22 @@
+{
+ "planner": "qwen2.5:1.5b",
+ "judge_model": "qwen2.5:3b",
+ "k": 5,
+ "n_expressions": 161,
+ "by_temperature": {
+  "0.0": {
+   "false_alarm_rate": 0.049689440993788817,
+   "reflag_given_flag": 1.0,
+   "flag_given_no_flag": 0.0,
+   "share_flagged_every_time": 0.049689440993788817,
+   "share_flagged_at_least_once": 0.049689440993788817
+  },
+  "0.7": {
+   "false_alarm_rate": 0.05714285714285714,
+   "reflag_given_flag": 0.7631578947368421,
+   "flag_given_no_flag": 0.0049504950495049506,
+   "share_flagged_every_time": 0.043478260869565216,
+   "share_flagged_at_least_once": 0.09316770186335403
+  }
+ }
+}

@@ -1,0 +1,9 @@
+[project]
+name = "ereplan-pilot"
+version = "0.1.0"
+description = "Pilot simulation of the e-Replan three-zone check-and-switch rule (simulated prices, CPU only)"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
